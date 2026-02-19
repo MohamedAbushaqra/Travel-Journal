@@ -1,0 +1,85 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --bg-page: #0f1320;
+  --header-bg: #0b0f19;
+  --accent: #6d8cff;
+  --accent-light: #86a0ff;
+  --text-heading: #f3f6ff;
+  --text-body: #cfd7ee;
+  --text-muted: #9ba7c7;
+  --link: #8fa6ff;
+  --link-hover: #b5c4ff;
+  --bg-tag: #1b2439;
+  --card-bg: #151d31;
+  --shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
+  --border: #283453;
+  --bg-hover: #1b2742;
+  --input-bg: #111a2d;
+  --blockquote-bg: #18223a;
+  --code-bg: #101728;
+  --table-border: #2b3757;
+  --table-header-bg: #1a2741;
+  --table-row-alt: #152038;
+  --edge-bg: #16181e;
+  --header-text: #f3f6ff;
+  --surface-strong: #10182a;
+  --surface-deep: #0d1422;
+  --overlay-dark: rgba(8, 10, 14, 0.88);
+}
+
+:root[data-theme="light"] {
+  --bg-page: #f4f7ff;
+  --header-bg: #eef3ff;
+  --accent: #4e67d8;
+  --accent-light: #6883f2;
+  --text-heading: #15213f;
+  --text-body: #263252;
+  --text-muted: #5d6b8e;
+  --link: #3958ce;
+  --link-hover: #2f49b2;
+  --bg-tag: #e6ecff;
+  --card-bg: #ffffff;
+  --shadow: 0 12px 30px rgba(27, 49, 122, 0.12);
+  --border: #ccd6f4;
+  --bg-hover: #dde6ff;
+  --input-bg: #f8faff;
+  --blockquote-bg: #edf2ff;
+  --code-bg: #edf2ff;
+  --table-border: #d5def7;
+  --table-header-bg: #e9efff;
+  --table-row-alt: #f5f8ff;
+  --edge-bg: #dfe7ff;
+  --header-text: #1d2a4a;
+  --surface-strong: #eaf0ff;
+  --surface-deep: #dde7ff;
+  --overlay-dark: rgba(32, 44, 72, 0.62);
+}
+
+body {
+  font-family: Inter, "Segoe UI", -apple-system, BlinkMacSystemFont, Roboto, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background:
+    radial-gradient(1200px 700px at 10% -10%, rgba(109, 140, 255, 0.2), transparent 65%),
+    radial-gradient(900px 600px at 95% 0%, rgba(123, 211, 255, 0.12), transparent 60%),
+    var(--bg-page);
+  min-height: 100vh;
+  color: var(--text-body);
+  line-height: 1.6;
+}
+
+:root[data-theme="light"] body {
+  background:
+    radial-gradient(1200px 700px at 10% -10%, rgba(86, 117, 255, 0.12), transparent 65%),
+    radial-gradient(900px 600px at 95% 0%, rgba(123, 211, 255, 0.08), transparent 60%),
+    var(--bg-page);
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New', monospace;
+}

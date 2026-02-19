@@ -1,0 +1,13 @@
+# Environment variables
+.env
+.DS_Store
+
+# Certbot certificates
+certbot/
+
+# Backend persistent database/uploads
+backend/data/
+
+# Nginx config backups
+nginx/*.backup
+nginx/*-temp.conf
